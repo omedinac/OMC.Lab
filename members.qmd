@@ -70,7 +70,7 @@ BSc Student
 Researcher at National Cancer Institute
 :::
 ::: {.member-card}
-![](images/members/the_omc.jpg){.member-photo}
+![](images/members/omc.png){.member-photo}
 
 [**Oscar Medina**](members/oscar-medina.qmd)  
 Researcher at Hospital Infantil de Mexico

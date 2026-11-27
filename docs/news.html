@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.5">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,7 +26,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -40,14 +60,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-3b9ea68436acb9022c2fbce6dbb58b06.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-82e50cdd1c501cdc5748347d4d4d4e47.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-b20aecaac1bc79d5df2f3f843fc3f6a1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/quarto-auto-dark-mode-1.0.0/auto-dark-mode.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -98,12 +119,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -154,7 +169,6 @@ window.Quarto = {
     <span class="navbar-title">Castro-Medina Lab</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
@@ -188,6 +202,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -197,7 +212,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(8)</span></div><div class="category" data-category="RGlmdXNpJUMzJUIzbg==">Difusión <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWVldGluZ3M=">Meetings <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UGFwZXJz">Papers <span class="quarto-category-count">(6)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(11)</span></div><div class="category" data-category="RGlmdXNpJUMzJUIzbg==">Difusión <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWVldGluZ3M=">Meetings <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UGFwZXJz">Papers <span class="quarto-category-count">(9)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -222,22 +237,23 @@ window.Quarto = {
 
 <div id="listing-news" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="TWVldGluZ3M=" data-listing-date-sort="1790143200000" data-listing-file-modified-sort="1785346515742" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
-<div class="thumbnail"><a href="./news/meetings.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="TWVldGluZ3M=" data-listing-date-sort="1795759200000" data-listing-file-modified-sort="1785346515742" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
+<div class="thumbnail"><a href="./news/meetings.html" class="no-external-icon">
 
 <img loading="lazy" src="./news/omclab.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/meetings.html" class="no-external">Meetings &amp; Conferences</a>
+<a href="./news/meetings.html" class="no-external-icon">Meetings &amp; Conferences</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('TWVldGluZ3M='); return false;">Meetings</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/meetings.html" class="no-external">
+<div class="listing-description">
+<a href="./news/meetings.html" class="no-external-icon">
 
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -251,12 +267,13 @@ window.Quarto = {
 <p></p>
 </div>
 
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/meetings.html" class="no-external">
+<a href="./news/meetings.html" class="no-external-icon">
 <div class="listing-date">
-September 23, 2026
+November 27, 2026
 </div>
 <div class="listing-author">
 the lab
@@ -264,27 +281,125 @@ the lab
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="UGFwZXJz" data-listing-date-sort="1789624800000" data-listing-file-modified-sort="1790179254300" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="238">
-<div class="thumbnail"><a href="./news/paper06.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="UGFwZXJz" data-listing-date-sort="1794981600000" data-listing-file-modified-sort="1795799980826" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="232">
+<div class="thumbnail"><a href="./news/paper09.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
-<img loading="lazy" src="./news/fronimmunol.png" class="thumbnail-image">
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/paper06.html" class="no-external">Immune and body composition signatures of neurodevelopmental impairments in preterm preschoolers</a>
+<a href="./news/paper09.html" class="no-external-icon">Recombinant production and refolding of an aggregation-prone engineered human leptin variant</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/paper06.html" class="no-external">
-Background: Preterm birth is a primary risk factor for long-term neurodevelopmental deficits. While acute neonatal inflammation is a known disruptor of brain development…
-</a></div>
+<div class="listing-description">
+<a href="./news/paper09.html" class="no-external-icon">
+Here we describe the production, purification, refolding and biophysical characterization of W100E-3C, a human leptin variant derived from the W100E construct by introducing…
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/paper06.html" class="no-external">
+<a href="./news/paper09.html" class="no-external-icon">
+<div class="listing-date">
+November 18, 2026
+</div>
+<div class="listing-author">
+Samantha Ysais-Chonga, Brenda Chimal-Vega, Maricruz Anaya Reyes, Marisol López-Hidalgo, Oscar Medina-Contreras, Claudia G. Benítez-Cardoza
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="UGFwZXJz" data-listing-date-sort="1793944800000" data-listing-file-modified-sort="1795799975220" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="183">
+<div class="thumbnail"><a href="./news/paper08.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/paper08.html" class="no-external-icon">Angiotensin II-Induced Cardiac Fibrosis: Genomic and Molecular Drivers, Emerging Biomarkers and Therapeutic Perspectives</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
+
+</div>
+<div class="listing-description">
+<a href="./news/paper08.html" class="no-external-icon">
+Chronically elevated angiotensin II (Ang II) drives adverse cardiac remodelling, converting a reparative response into progressive interstitial and perivascular fibrosis…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./news/paper08.html" class="no-external-icon">
+<div class="listing-date">
+November 6, 2026
+</div>
+<div class="listing-author">
+Nancy Lucero Martínez-Rodríguez, Javier Alonzo Campos-González, César López-Camarillo, Oscar Medina-Contreras
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="UGFwZXJz" data-listing-date-sort="1791525600000" data-listing-file-modified-sort="1795799965003" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="192">
+<div class="thumbnail"><a href="./news/paper07.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/paper07.html" class="no-external-icon">Modulation of FOXO3 Transcriptional Regulation by Cisplatin and Curcumin in Human Embryonic Kidney Cells</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
+
+</div>
+<div class="listing-description">
+<a href="./news/paper07.html" class="no-external-icon">
+Cisplatin is a highly effective anti-neoplastic agent, but its clinical application is limited by its association with severe nephrotoxicity. Although extensive research has…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./news/paper07.html" class="no-external-icon">
+<div class="listing-date">
+October 9, 2026
+</div>
+<div class="listing-author">
+Edson Coronado-Moreno, Victor Mendoza-Santos, Isabel Larre, Diana González-Cázares, Elisa Dorantes, Oscar Medina-Contreras, Adriana Sánchez-Boiso, Benjamin A. Rodriguez-Espino, Omar Guadarrama, Mara Medeiros
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="UGFwZXJz" data-listing-date-sort="1789624800000" data-listing-file-modified-sort="1795799954244" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="224">
+<div class="thumbnail"><a href="./news/paper06.html" class="no-external-icon">
+
+<img loading="lazy" src="./news/fronimmunol.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./news/paper06.html" class="no-external-icon">Immune and body composition signatures of neurodevelopmental impairments in preterm preschoolers</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
+
+</div>
+<div class="listing-description">
+<a href="./news/paper06.html" class="no-external-icon">
+<strong>Background</strong>: Preterm birth is a primary risk factor for long-term neurodevelopmental de cits. While acute neonatal in ammation is a known disruptor of brain development, the…<strong></strong><strong></strong><strong></strong>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./news/paper06.html" class="no-external-icon">
 <div class="listing-date">
 September 17, 2026
 </div>
@@ -294,54 +409,58 @@ Bahena-Delgado AI, Hernandez-Chavez C, Martínez-Medina S, Gil-Martínez G, Canu
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="RGlmdXNpJUMzJUIzbg==" data-listing-date-sort="1785564000000" data-listing-file-modified-sort="1785346543857" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
-<div class="thumbnail"><a href="./news/dai_difusion.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="RGlmdXNpJUMzJUIzbg==" data-listing-date-sort="1785564000000" data-listing-file-modified-sort="1785346543857" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
+<div class="thumbnail"><a href="./news/dai_difusion.html" class="no-external-icon">
 
 <img loading="lazy" src="./news/equipo.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/dai_difusion.html" class="no-external">Beneficios de una dieta anti-inflamatoria en comparación con una dieta baja en residuos durante la quimio-radioterapia concomitante en pacientes con cáncer cervicouterino localmente avanzado: un ensayo clínico aleatorizado</a>
+<a href="./news/dai_difusion.html" class="no-external-icon">Beneficios de una dieta anti-inflamatoria en comparación con una dieta baja en residuos durante la quimio-radioterapia concomitante en pacientes con cáncer cervicouterino localmente avanzado: un ensayo clínico aleatorizado</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGlmdXNpJUMzJUIzbg=='); return false;">Difusión</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/dai_difusion.html" class="no-external">
+<div class="listing-description">
+<a href="./news/dai_difusion.html" class="no-external-icon">
 Hace algunos años, se sabía muy poco sobre qué alimentación debían llevar las personas con cáncer que recibían tratamientos como la quimioterapia o la radioterapia. Por eso…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/dai_difusion.html" class="no-external">
+<a href="./news/dai_difusion.html" class="no-external-icon">
 <div class="listing-date">
 August 1, 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="UGFwZXJz" data-listing-date-sort="1784527200000" data-listing-file-modified-sort="1784647724968" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="198">
-<div class="thumbnail"><a href="./news/paper05.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="UGFwZXJz" data-listing-date-sort="1784527200000" data-listing-file-modified-sort="1795799969500" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="198">
+<div class="thumbnail"><a href="./news/paper05.html" class="no-external-icon">
 
 <img loading="lazy" src="./news/nutraceuticals.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/paper05.html" class="no-external">Addressing the Gut Microbiota–Immunometabolism Axis in Pediatric Sarcopenic Obesity: The Therapeutic Potential of Dietary Anthocyanins and Microbial Galactose Metabolism</a>
+<a href="./news/paper05.html" class="no-external-icon">Addressing the Gut Microbiota–Immunometabolism Axis in Pediatric Sarcopenic Obesity: The Therapeutic Potential of Dietary Anthocyanins and Microbial Galactose Metabolism</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/paper05.html" class="no-external">
+<div class="listing-description">
+<a href="./news/paper05.html" class="no-external-icon">
 Pediatric sarcopenic obesity (PSO) is an emerging conceptual framework characterized by the coexistence of excess visceral adiposity and impaired skeletal muscle accretion.…<span class="math inline"></span><span class="math inline"></span>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/paper05.html" class="no-external">
+<a href="./news/paper05.html" class="no-external-icon">
 <div class="listing-date">
 July 20, 2026
 </div>
@@ -351,27 +470,29 @@ Rueda-Escalona AA, Palazuelos-Altamirano LF, Zaldívar-Díaz P, Landa-Esquivias 
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="UGFwZXJz" data-listing-date-sort="1781071200000" data-listing-file-modified-sort="1785346209530" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="265">
-<div class="thumbnail"><a href="./news/paper04.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="UGFwZXJz" data-listing-date-sort="1781071200000" data-listing-file-modified-sort="1785346209530" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="265">
+<div class="thumbnail"><a href="./news/paper04.html" class="no-external-icon">
 
 <img loading="lazy" src="./news/frontnut.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/paper04.html" class="no-external">Benefits of an anti-inflammatory diet compared to a low-residue diet during concurrent chemoradiation therapy for patients with locally advanced cervical cancer: A randomized clinical trial</a>
+<a href="./news/paper04.html" class="no-external-icon">Benefits of an anti-inflammatory diet compared to a low-residue diet during concurrent chemoradiation therapy for patients with locally advanced cervical cancer: A randomized clinical trial</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/paper04.html" class="no-external">
+<div class="listing-description">
+<a href="./news/paper04.html" class="no-external-icon">
 <strong>Background</strong>. Gastrointestinal (GI) toxicity frequently occurs in patients with locally advanced cervical cancer receiving concurrent chemoradiotherapy, often resulting in…<strong></strong><strong></strong><strong></strong><strong></strong>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/paper04.html" class="no-external">
+<a href="./news/paper04.html" class="no-external-icon">
 <div class="listing-date">
 June 10, 2026
 </div>
@@ -381,27 +502,29 @@ Luvian-Morales J, Rueda-Escalona AA, Delgadillo-González M, Cetina-Pérez LC, V
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="UGFwZXJz" data-listing-date-sort="1776837600000" data-listing-file-modified-sort="1778942857000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="180">
-<div class="thumbnail"><a href="./news/paper03.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="UGFwZXJz" data-listing-date-sort="1776837600000" data-listing-file-modified-sort="1778942857000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="180">
+<div class="thumbnail"><a href="./news/paper03.html" class="no-external-icon">
 
 <img loading="lazy" src="./news/nutcan.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/paper03.html" class="no-external">Comparison of two instruments to assess the impact of cachexia on quality of life in women with cervical cancer</a>
+<a href="./news/paper03.html" class="no-external-icon">Comparison of two instruments to assess the impact of cachexia on quality of life in women with cervical cancer</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/paper03.html" class="no-external">
+<div class="listing-description">
+<a href="./news/paper03.html" class="no-external-icon">
 Cancer-associated cachexia (CAC) is common in cervical cancer (CC) patients. This condition affects the Health-related quality of life (HRQL). This study aims to assess the…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/paper03.html" class="no-external">
+<a href="./news/paper03.html" class="no-external-icon">
 <div class="listing-date">
 April 22, 2026
 </div>
@@ -411,27 +534,29 @@ Luvián-Morales J, Galvan-Cota LD, Galvan-Cota LD, Castro-Eguiluz D, Oñate-Oca�
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="UGFwZXJz" data-listing-date-sort="1755151200000" data-listing-file-modified-sort="1778942850000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="360">
-<div class="thumbnail"><a href="./news/paper01.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-categories="UGFwZXJz" data-listing-date-sort="1755151200000" data-listing-file-modified-sort="1778942850000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="360">
+<div class="thumbnail"><a href="./news/paper01.html" class="no-external-icon">
 
 <img loading="lazy" src="./news/scirep.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/paper01.html" class="no-external">HPV vaccination improves immune response in children with respiratory papillomatosis</a>
+<a href="./news/paper01.html" class="no-external-icon">HPV vaccination improves immune response in children with respiratory papillomatosis</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/paper01.html" class="no-external">
+<div class="listing-description">
+<a href="./news/paper01.html" class="no-external-icon">
 Recurrent respiratory papillomatosis (RRP) is a pathology characterized by the presence of neoplasm in the epithelium of the airways, where the larynx is the main affected…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/paper01.html" class="no-external">
+<a href="./news/paper01.html" class="no-external-icon">
 <div class="listing-date">
 August 14, 2025
 </div>
@@ -441,27 +566,29 @@ Prieto-Islas MA, Godoy-Dahbura E, Villalpando-Sánchez DC, Cortés-Benavides C, 
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="UGFwZXJz" data-listing-date-sort="1712383200000" data-listing-file-modified-sort="1778942854000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="200">
-<div class="thumbnail"><a href="./news/paper02.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="UGFwZXJz" data-listing-date-sort="1712383200000" data-listing-file-modified-sort="1778942854000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="200">
+<div class="thumbnail"><a href="./news/paper02.html" class="no-external-icon">
 
 <img loading="lazy" src="./news/jjco.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/paper02.html" class="no-external">Quality of life but not cachexia definitions are associated with overall survival in women with cervical cancer: a STROBE-compliant cohort study</a>
+<a href="./news/paper02.html" class="no-external-icon">Quality of life but not cachexia definitions are associated with overall survival in women with cervical cancer: a STROBE-compliant cohort study</a>
 </h3>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UGFwZXJz'); return false;">Papers</div>
 
 </div>
-<div class="delink listing-description"><a href="./news/paper02.html" class="no-external">
+<div class="listing-description">
+<a href="./news/paper02.html" class="no-external-icon">
 Gut microbiota plays a crucial role in modulating immune responses, including effector response to infection and surveillance of tumors. This article summarizes the current…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./news/paper02.html" class="no-external">
+<a href="./news/paper02.html" class="no-external-icon">
 <div class="listing-date">
 April 6, 2024
 </div>
@@ -553,11 +680,34 @@ Luvián-Morales J, Delgadillo-González M, Castro-Eguiluz D, Oñate-Ocaña LF, C
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -566,8 +716,72 @@ Luvián-Morales J, Delgadillo-González M, Castro-Eguiluz D, Oñate-Ocaña LF, C
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -581,6 +795,7 @@ Luvián-Morales J, Delgadillo-González M, Castro-Eguiluz D, Oñate-Ocaña LF, C
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -743,44 +958,54 @@ Luvián-Morales J, Delgadillo-González M, Castro-Eguiluz D, Oñate-Ocaña LF, C
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -878,6 +1103,9 @@ Luvián-Morales J, Delgadillo-González M, Castro-Eguiluz D, Oñate-Ocaña LF, C
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

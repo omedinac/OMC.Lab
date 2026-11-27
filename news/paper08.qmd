@@ -1,0 +1,33 @@
+---
+title: "Angiotensin II-Induced Cardiac Fibrosis: Genomic and Molecular Drivers, Emerging Biomarkers and Therapeutic Perspectives"
+author: Nancy Lucero Martínez-Rodríguez, Javier Alonzo Campos-González, César López-Camarillo, Oscar Medina-Contreras
+date: 2026-11-06
+categories: "Papers"
+#image: fronimmunol.png
+---
+
+::: callout-important
+## *International Journal of Molecular Sciences* 27:9944 
+
+Chronically elevated angiotensin II (Ang II) drives adverse cardiac remodelling, converting
+a reparative response into progressive interstitial and perivascular fibrosis that stiffens
+the ventricle and precedes overt heart failure. Acting through the angiotensin II type 1
+receptor, Ang II generates reactive oxygen species, recruits and polarises immune cells
+and activates resident fibroblasts, converging on transforming growth factor-β (TGF-β)-
+dependent and mechanotransductive programmes that drive myofibroblast differentiation
+and excessive extracellular matrix (ECM) deposition. The magnitude of this response varies
+between patients: germline variation in renin–angiotensin–aldosterone system (RAAS)
+genes, loci for heart failure and imaging-defined fibrosis, epigenomic reprogramming of the
+fibroblast, non-coding RNA networks and metabolic rewiring of collagen-producing cells
+all modulate the transition from compensated hypertrophy to fibrotic failure. This review
+integrates these genomic, epigenomic, transcriptomic and metabolomic layers with the
+signalling architecture of Ang II-induced fibrosis, and reviews the circulating biomarkers—
+collagen turnover peptides, matricellular and immune mediators, non-coding RNAs and
+cell-free DNA methylation signatures—that could detect fibrotic activity before remodelling
+becomes irreversible. We then consider why fibrosis regression under RAAS blockade
+appears heterogeneous, which emerging targets are mechanistically credible, and how
+genotype–biomarker–imaging phenotyping could enrich antifibrotic trials. Priorities for
+ancestrally diverse cohorts and standardised biomarker methodology are identified.
+:::
+
+[doi](https://doi.org/10.3390/ijms27219944) <!--(https://doi.org/10.3389/fimmu.2026.1941190)-->

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.5">
+<meta name="generator" content="quarto-1.12.3">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,7 +26,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+@media print {
+  html {
+    color-scheme: light only;
+  }
+  html, body, pre, code {
+    background-color: transparent;
+  }
+  body, a, a:visited, blockquote {
+    color: black;
+  }
+  pre, code {
+    padding: 0;
+  }
+  p, h2, h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -40,14 +60,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-3b9ea68436acb9022c2fbce6dbb58b06.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c65da67e2ccd7271deb104e05bb4b4d6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-82e50cdd1c501cdc5748347d4d4d4e47.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-b20aecaac1bc79d5df2f3f843fc3f6a1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/quarto-auto-dark-mode-1.0.0/auto-dark-mode.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -98,12 +119,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -126,12 +141,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -182,7 +191,6 @@ window.Quarto = {
     <span class="navbar-title">Castro-Medina Lab</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
@@ -216,6 +224,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -265,8 +274,8 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="latest-news">Latest news</h2>
 <div id="listing-latest-news" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="TWVldGluZ3M=" data-listing-date-sort="1790143200000" data-listing-file-modified-sort="1785346515742" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
-<a href="./news/meetings.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="0" data-categories="TWVldGluZ3M=" data-listing-date-sort="1795759200000" data-listing-file-modified-sort="1785346515742" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53">
+<a href="./news/meetings.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="./news/omclab.jpg" class="thumbnail-image card-img" style="height: 150px;">
@@ -275,7 +284,7 @@ window.Quarto = {
 <h5 class="no-anchor card-title listing-title">
 Meetings &amp; Conferences
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -295,55 +304,51 @@ Meetings &amp; Conferences
 the lab
 </div>
 <div class="listing-date">
-September 23, 2026
+November 27, 2026
 </div>
 </div>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="UGFwZXJz" data-listing-date-sort="1789624800000" data-listing-file-modified-sort="1790179254300" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="238">
-<a href="./news/paper06.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="1" data-categories="UGFwZXJz" data-listing-date-sort="1794981600000" data-listing-file-modified-sort="1795799980826" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="232">
+<a href="./news/paper09.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./news/fronimmunol.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
+<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Immune and body composition signatures of neurodevelopmental impairments in preterm preschoolers
+Recombinant production and refolding of an aggregation-prone engineered human leptin variant
 </h5>
-<div class="card-text listing-description delink">
-Background: Preterm birth is a primary risk factor for long-term neurodevelopmental deficits. While acute neonatal inflammation is a known disruptor of brain development…
+<div class="card-text listing-description">
+Here we describe the production, purification, refolding and biophysical characterization of W100E-3C, a human leptin variant derived from the W100E construct by introducing…
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
-Bahena-Delgado AI, Hernandez-Chavez C, Martínez-Medina S, Gil-Martínez G, Canul-Euan AA, Mancilla-Herrera I, Rodríguez-Hernández C, Rojo-Prieto BJ, Rodríguez-Cano AM, Perichart-Perera O, Morales-González J, Estrada-Gutierrez G, Irles C, Medina-Contreras O, Gonzalez-Perez G
+Samantha Ysais-Chonga, Brenda Chimal-Vega, Maricruz Anaya Reyes, Marisol López-Hidalgo, Oscar Medina-Contreras, Claudia G. Benítez-Cardoza
 </div>
 <div class="listing-date">
-September 17, 2026
+November 18, 2026
 </div>
 </div>
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="RGlmdXNpJUMzJUIzbg==" data-listing-date-sort="1785564000000" data-listing-file-modified-sort="1785346543857" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="50">
-<a href="./news/dai_difusion.html" class="quarto-grid-link">
+<div class="g-col-1" data-index="2" data-categories="UGFwZXJz" data-listing-date-sort="1793944800000" data-listing-file-modified-sort="1795799975220" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="183">
+<a href="./news/paper08.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./news/equipo.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
+<div class="listing-item-img-placeholder card-img-top" style="height: 150px;">&nbsp;</div>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
-Beneficios de una dieta anti-inflamatoria en comparación con una dieta baja en residuos durante la quimio-radioterapia concomitante en pacientes con cáncer cervicouterino localmente avanzado: un ensayo clínico aleatorizado
+Angiotensin II-Induced Cardiac Fibrosis: Genomic and Molecular Drivers, Emerging Biomarkers and Therapeutic Perspectives
 </h5>
-<div class="card-text listing-description delink">
-Hace algunos años, se sabía muy poco sobre qué alimentación debían llevar las personas con cáncer que recibían tratamientos como la quimioterapia o la radioterapia. Por eso…
+<div class="card-text listing-description">
+Chronically elevated angiotensin II (Ang II) drives adverse cardiac remodelling, converting a reparative response into progressive interstitial and perivascular fibrosis…
 </div>
 <div class="card-attribution card-text-small justify">
 <div class="listing-author">
-
+Nancy Lucero Martínez-Rodríguez, Javier Alonzo Campos-González, César López-Camarillo, Oscar Medina-Contreras
 </div>
 <div class="listing-date">
-August 1, 2026
+November 6, 2026
 </div>
 </div>
 </div>
@@ -401,7 +406,7 @@ Warning
 <div id="listing-ongoing-projects" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
 <div class="g-col-1" data-index="0" data-categories="SW5mbGFtbWF0aW9uJTJDQ2FuY2VyJTJDT25nb2luZyUyMFByb2plY3Q=" data-listing-date-sort="1781071200000" data-listing-file-modified-sort="1781375987000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="8">
-<a href="./projects/dai.html" class="quarto-grid-link">
+<a href="./projects/dai.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="./images/projects/scientisation.png" class="thumbnail-image card-img" style="height: 150px;">
@@ -410,7 +415,7 @@ Warning
 <h5 class="no-anchor card-title listing-title">
 Role of diet in cancer
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 <hr>
 </div>
 <div class="card-attribution card-text-small justify">
@@ -425,7 +430,7 @@ June 10, 2026
 </div></a>
 </div>
 <div class="g-col-1" data-index="1" data-categories="TWV0YWJvbGlzbSUyQ09uZ29pbmclMjBQcm9qZWN0" data-listing-date-sort="1741586400000" data-listing-file-modified-sort="1781374692000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="411">
-<a href="./projects/metabolism-sectei.html" class="quarto-grid-link">
+<a href="./projects/metabolism-sectei.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
 <img loading="lazy" src="./images/projects/scientisation.png" class="thumbnail-image card-img" style="height: 150px;">
@@ -434,7 +439,7 @@ June 10, 2026
 <h5 class="no-anchor card-title listing-title">
 Effect of gut microbiome metabolites on insulin resistance in pediatric patients with obesity and sarcopenia
 </h5>
-<div class="card-text listing-description delink">
+<div class="card-text listing-description">
 <p>This research project evaluates the association between microbiota metabolites and insulin resistance in pediatric obesity</p>
 </div>
 <div class="card-attribution card-text-small justify">
@@ -443,6 +448,174 @@ Diana Villalpando, Paulina Zaldivar, Arleth Garibay, Oscar Medina
 </div>
 <div class="listing-date">
 March 10, 2025
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="TWljcm9iaW90YSUyQ09uZ29pbmclMjBQcm9qZWN0JTJDQ29sbGFib3JhdGlvbnM=" data-listing-date-sort="1646892000000" data-listing-file-modified-sort="1781376944000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./projects/caries.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/projects/eu_finance.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Unidad de Investigación Epidemiológica en Endocrinología y Nutrición
+</h5>
+<div class="card-text listing-description">
+<p>This doctoral research project studies inflammation in metabolic diseases</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+America Miranda, Carolina Barajas, Oscar Medina
+</div>
+<div class="listing-date">
+March 10, 2022
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="SW5mbGFtbWF0aW9uJTJDQ2FuY2VyJTJDT25nb2luZyUyMFByb2plY3Q=" data-listing-date-sort="1646892000000" data-listing-file-modified-sort="1778944944000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./projects/cart.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/projects/eu_finance.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Design and validation of a proof-of-concept for targeted CAR-T cells
+</h5>
+<div class="card-text listing-description">
+<p>This doctoral research project studies inflammation in metabolic diseases</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Oscar Medina
+</div>
+<div class="listing-date">
+March 10, 2022
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="4" data-categories="TWV0YWJvbGlzbSUyQ09uZ29pbmclMjBQcm9qZWN0JTJDQ29sbGFib3JhdGlvbnM=" data-listing-date-sort="1646892000000" data-listing-file-modified-sort="1781376787000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="264">
+<a href="./projects/ciic.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/projects/eu_finance.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+División de Ciencias de la Salud
+</h5>
+<div class="card-text listing-description">
+<p>This research collaboration studies the role of the IL-36 family in inflammation in metabolic diseases</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Nicte Figueroa, Oscar Medina
+</div>
+<div class="listing-date">
+March 10, 2022
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="5" data-categories="SW5mbGFtbWF0aW9uJTJDQ2FuY2VyJTJDT25nb2luZyUyMFByb2plY3QlMkNDb2xsYWJvcmF0aW9ucw==" data-listing-date-sort="1646892000000" data-listing-file-modified-sort="1781376952000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./projects/exosomes.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/projects/eu_finance.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+FES - Zaragoza
+</h5>
+<div class="card-text listing-description">
+<p>This doctoral research project studies inflammation</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Marta Castro, Oscar Medina
+</div>
+<div class="listing-date">
+March 10, 2022
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="6" data-categories="TXVjb3NhbCUyMEltbXVub2xvZ3klMkNPbmdvaW5nJTIwUHJvamVjdA==" data-listing-date-sort="1646892000000" data-listing-file-modified-sort="1778944958000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./projects/ifng.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/projects/eu_finance.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Role of the interferon-gamma receptor in mouse intestinal epithelial cells
+</h5>
+<div class="card-text listing-description">
+<p>This doctoral research project studies inflammation in metabolic diseases</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Brenda Hernandez, Oscar Medina
+</div>
+<div class="listing-date">
+March 10, 2022
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="7" data-categories="TWV0YWJvbGlzbSUyQ09uZ29pbmclMjBQcm9qZWN0" data-listing-date-sort="1646892000000" data-listing-file-modified-sort="1778944968000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./projects/leptin.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/projects/eu_finance.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Effect of leptin on modulating inflammation in obesity
+</h5>
+<div class="card-text listing-description">
+<p>This doctoral research project studies inflammation in metabolic diseases</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Samantha Ysais, Oscar Medina
+</div>
+<div class="listing-date">
+March 10, 2022
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="8" data-categories="SW5mbGFtbWF0aW9uJTJDQ2FuY2VyJTJDTWljcm9iaW90YSUyQ09uZ29pbmclMjBQcm9qZWN0" data-listing-date-sort="1646892000000" data-listing-file-modified-sort="1781374674000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="1">
+<a href="./projects/leukemia.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./images/projects/eu_finance.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Metabolic diversity of the gut microbiota as a predictor of treatment success in leukemia
+</h5>
+<div class="card-text listing-description">
+<p>This doctoral research project studies inflammation in metabolic diseases</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Tania Angeles, Oscar Medina
+</div>
+<div class="listing-date">
+March 10, 2022
 </div>
 </div>
 </div>
@@ -532,11 +705,34 @@ March 10, 2025
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var opensNewContext = (link) => {
+        var target = (link.getAttribute("target") || "").toLowerCase();
+        return target !== "" && !["_self", "_parent", "_top"].includes(target);
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -545,8 +741,72 @@ March 10, 2025
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+        if (opensNewContext(link)) {
+          describeNewWindow(link);
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -560,6 +820,7 @@ March 10, 2025
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -722,44 +983,54 @@ March 10, 2025
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -857,6 +1128,9 @@ March 10, 2025
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

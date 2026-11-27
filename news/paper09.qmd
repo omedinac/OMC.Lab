@@ -1,0 +1,29 @@
+---
+title: "Recombinant production and refolding of an aggregation-prone engineered human leptin variant"
+author: Samantha Ysais-Chonga, Brenda Chimal-Vega, Maricruz Anaya Reyes, Marisol López-Hidalgo, Oscar Medina-Contreras, Claudia G. Benítez-Cardoza
+date: 2026-11-18
+categories: "Papers"
+#image: fronimmunol.png
+---
+
+::: callout-important
+## *Protein Expression and Purification* 245:107038
+
+Here we describe the production, purification, refolding and biophysical characterization of W100E-3C, a human
+leptin variant derived from the W100E construct by introducing one cysteine at a solvent-exposed site outside the
+currently defined receptor-binding interfaces. Mature leptin carries only the two cysteines of its native disulfide
+bond, so W100E-3C holds three, one unpaired; it is the first of two substitutions intended to build a second
+disulfide bond. The variant aggregated far more readily than its parent during recovery from inclusion bodies, so
+culture and refolding conditions were adapted. Response-surface analysis of a Box–Behnken screen showed that
+growth depended on the ammonium phosphate concentration alone, and identified a suitable medium. Aggregation
+proved to arise at a single stage, the final transfer from 0.25 M urea into urea-free buffer; one extra dialysis
+step at 0.1 M urea, splitting that transition into two, raised the recovery of purified protein from 8.86 to 14.54 mg
+per litre of culture. Far-UV circular dichroism showed that W100E-3C retains the predominantly α-helical profile
+of W100E, yet it is less stable: at pH 8.0 its apparent transition temperature is 6.5 ◦C lower (58.6 against 65.1 ◦C)
+and its urea midpoint falls from 4.88 to 3.11 M, while the apparent unfolding enthalpies remain comparable (210
+and 202 kJ mol-1); cooling retraced neither transition, indicating pronounced hysteresis. A single cysteine can
+therefore preserve the fold while relocating the step at which recovery fails, locating that step proved more useful
+than slowing the whole procedure.
+:::
+
+[doi](https://doi.org/10.1016/j.pep.2026.107038) <!--(https://doi.org/10.3389/fimmu.2026.1941190)-->
